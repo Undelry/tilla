@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tilla"
+version = "0.1.0"
+description = "Continual Learning Engine with Orthogonal Subspace Constraints (O-LoRA)"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "peft>=0.10",
+    "click>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/undelry/tilla"
+Repository = "https://github.com/undelry/tilla"
+
+[project.optional-dependencies]
+llm = ["transformers>=4.37", "accelerate>=0.25"]
+eeg = ["scipy>=1.10"]
+dev = ["pytest", "matplotlib"]
+
+[project.scripts]
+tilla = "undelry_cl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

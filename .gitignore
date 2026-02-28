@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data (large binary files)
+data/
+
+# Results (regenerable)
+results/cross_subject/*.json
+results/cross_session/*.json
+results/lora_hparam_search.json
+results/figures/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Misc
+*.log
+
+# Bootstrap scripts (not part of the package)
+setup_undelry_cl.py
+setup_month2.py
